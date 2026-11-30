@@ -31,10 +31,10 @@ it is. The agents make me faster; they don't make the decisions.
 
 #### Featured projects
 
-<img src="assets/kalino.png" width="24" height="24" align="absmiddle" alt=""> **[Kalino](https://github.com/Mosaik114/kalino)** — iPhone app for learning languages: Arabic, German and English, from the first letter to real texts  
-Nine courses, each language learnable from the other two or from itself. Animated, hand-painted lessons,
-spaced-repetition flashcards and a graded reader, all drawn in code. Private iCloud sync, on-device
-StoreKit 2, no tracking and no server. In TestFlight with 1,500+ logic tests. Source code is private.  
+<img src="assets/kalino.png" width="24" height="24" align="absmiddle" alt=""> **[Kalino](https://github.com/Mosaik114/kalino)** — iPhone app for learning Arabic or German, from the first letter to real texts  
+Explained in six languages: German, English, French, Turkish, Spanish and Arabic. Animated lessons painted in code,
+spaced-repetition flashcards and a small library of graded texts. Private iCloud sync, on-device StoreKit 2,
+no tracking and no server. In beta on TestFlight. Source code is private.  
 `Swift` · `SwiftUI` · `SwiftData` · `CloudKit` · `StoreKit 2` · `Core Text`
 
 <img src="assets/hams.png" width="24" height="24" align="absmiddle" alt=""> **[Hams Dictate](https://github.com/Mosaik114/hams-bachelorprojekt)** — local, privacy-first voice input for Windows and Linux  
